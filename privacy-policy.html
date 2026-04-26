@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — n8n o fluxo</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg: #0c0c0f;
+    --surface: #13131a;
+    --border: #1e1e2e;
+    --text: #e8e8f0;
+    --muted: #6b6b80;
+    --accent: #7c6af7;
+    --accent-soft: rgba(124,106,247,0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 0;
+    text-align: center;
+  }
+
+  .logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.25rem;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+  }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 2rem 6rem;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+
+  .updated {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-bottom: 3rem;
+    display: block;
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+    padding: 2rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+
+  h2 {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: var(--text);
+    font-size: 0.95rem;
+    opacity: 0.85;
+    margin-bottom: 0.75rem;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    margin: 0.5rem 0;
+  }
+
+  ul li {
+    padding: 0.3rem 0;
+    padding-left: 1.25rem;
+    position: relative;
+    color: var(--text);
+    font-size: 0.95rem;
+    opacity: 0.85;
+  }
+
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover { text-decoration: underline; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 2rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo">n8n o fluxo</span>
+</header>
+
+<main>
+  <h1>Política de Privacidade</h1>
+  <span class="updated">Última atualização: 26 de abril de 2026</span>
+
+  <section>
+    <h2>Sobre este aplicativo</h2>
+    <p>Este aplicativo ("n8n o fluxo") é uma integração técnica desenvolvida para automatizar interações na plataforma Instagram via Meta Graph API. Ele responde automaticamente a comentários e envia mensagens diretas em nome de uma conta profissional do Instagram.</p>
+    <p>O aplicativo não é um produto ou serviço oferecido ao público em geral.</p>
+  </section>
+
+  <section>
+    <h2>Quais dados são coletados</h2>
+    <p>O aplicativo acessa, de forma temporária e automatizada, as seguintes informações fornecidas pela Meta Platform via webhook:</p>
+    <ul>
+      <li>ID de usuário do Instagram (numérico, não nominativo por padrão)</li>
+      <li>Nome de usuário (@username) de quem comenta</li>
+      <li>Texto do comentário público feito em postagens</li>
+      <li>Texto de mensagens diretas recebidas na conta profissional</li>
+      <li>ID da mídia (postagem) relacionada ao comentário</li>
+    </ul>
+    <p>Nenhum dado sensível (senhas, dados financeiros, localização, dados de menores) é coletado ou armazenado.</p>
+  </section>
+
+  <section>
+    <h2>Como os dados são utilizados</h2>
+    <p>Os dados são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Identificar o autor do comentário e responder publicamente à interação</li>
+      <li>Enviar uma mensagem direta automática ao usuário que interagiu</li>
+      <li>Verificar se o usuário segue a conta profissional antes de enviar materiais</li>
+    </ul>
+    <p>Os dados não são vendidos, compartilhados com terceiros, usados para publicidade ou armazenados em banco de dados permanente.</p>
+  </section>
+
+  <section>
+    <h2>Armazenamento e retenção</h2>
+    <p>Os dados trafegam exclusivamente em memória durante a execução do fluxo automatizado (n8n self-hosted) e não são persistidos após o processamento. Nenhum banco de dados externo é utilizado para armazenar informações dos usuários.</p>
+  </section>
+
+  <section>
+    <h2>Base legal e plataformas de terceiros</h2>
+    <p>Este aplicativo opera sob as permissões concedidas pela Meta Platform (Instagram Graph API) e está em conformidade com os <a href="https://developers.facebook.com/terms/" target="_blank">Termos de Serviço da Meta para Desenvolvedores</a> e a <a href="https://www.facebook.com/policy.php" target="_blank">Política de Dados da Meta</a>.</p>
+    <p>O processamento ocorre com base no legítimo interesse do titular da conta profissional em automatizar respostas a interações públicas em suas publicações.</p>
+  </section>
+
+  <section>
+    <h2>Direitos dos usuários</h2>
+    <p>Qualquer usuário pode solicitar informações sobre o tratamento dos seus dados, bem como a exclusão de qualquer registro eventualmente gerado, entrando em contato pelo canal abaixo.</p>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>Para dúvidas, solicitações ou exercício de direitos relacionados a esta política:</p>
+    <p><strong>Responsável:</strong> João Victor<br>
+    <strong>Instagram:</strong> <a href="https://instagram.com/joaovs.ai" target="_blank">@joaovs.ai</a><br>
+    <strong>E-mail:</strong> <a href="mailto:contato@johnvic.shop">contato@johnvic.shop</a></p>
+  </section>
+</main>
+
+<footer>
+  © 2026 n8n o fluxo · Política de Privacidade
+</footer>
+
+</body>
+</html>
